@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Título da Página — Seu Projeto</title>
+    <link rel="stylesheet" href="./estoque.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Controle de estoque</h1>
+        <h2>Quantia</h2>
+        <form id="form-estoque">
+            <input id="nome-beneficiario" type="text" required placeholder="Nome completo " />          
+            <input id="estoque-A" type="number" required placeholder="Quantidade atual do estoque (A)" />
+            <input id="estoque-B" type="number" required placeholder="Quantidade atual do estoque (B)" />
+            <p class="error-message">
+                O estoque <b>B</b> precisa ser menor que <b>A</b> 
+            </p> 
+            <textarea placeholder="Descrição (opcional)"></textarea>
+            <button type="submit">Quantia total</button>
+        </form>
+        <p class="success-message"> 
+            O <b>nome</b> com valor de estoque A e B é <b>resultado</b>
+        </p>
+        <p class="sucess-BA ">
+            <b>estoqueB</b> maior que<b>estoqueA</b>concluido!
+        </p> 
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
+
+
